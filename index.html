@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | ShopNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ShopNow</h1>
+        <div class="header-cart">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <!-- Main Layout -->
+    <main class="shop-layout">
+
+        <!-- Left Side Products -->
+        <section class="container">
+
+            <h2>Our Products</h2>
+            <p class="subtitle">Explore our latest collection</p>
+
+            <div class="products">
+
+                <!-- Product 1 -->
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones">
+                    <h3>Wireless Headphones</h3>
+                    <p class="price">Rs. 3,500</p>
+                    <button onclick="addToCart(1)">Add to Cart</button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+                    <h3>Smart Watch</h3>
+                    <p class="price">Rs. 5,000</p>
+                    <button onclick="addToCart(2)">Add to Cart</button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoes">
+                    <h3>Running Shoes</h3>
+                    <p class="price">Rs. 4,500</p>
+                    <button onclick="addToCart(3)">Add to Cart</button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500" alt="Camera">
+                    <h3>Digital Camera</h3>
+                    <p class="price">Rs. 12,000</p>
+                    <button onclick="addToCart(4)">Add to Cart</button>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500" alt="Smart Watch Pro">
+                    <h3>Smart Watch Pro</h3>
+                    <p class="price">Rs. 6,500</p>
+                    <button onclick="addToCart(5)">Add to Cart</button>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500" alt="Earbuds">
+                    <h3>Wireless Earbuds</h3>
+                    <p class="price">Rs. 2,800</p>
+                    <button onclick="addToCart(6)">Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Right Side Shopping Cart -->
+        <aside class="cart-section">
+
+            <h2>🛒 Your Shopping Cart</h2>
+
+            <div id="cart-items">
+                <p class="empty">Your cart is empty!</p>
+            </div>
+
+            <div class="cart-footer">
+                <h3>Total: Rs. <span id="total">0</span></h3>
+
+                <button class="clear-btn" onclick="clearCart()">
+                    Clear Cart
+                </button>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
